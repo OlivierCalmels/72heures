@@ -948,3 +948,4 @@ $("#res-list").innerHTML = RESOURCES.map(g=>`<div class="panel"><h3>${g.t}</h3><
 renderCalc(); renderNames(); renderChecklist(); renderContacts(); renderFiles(); renderSaveBar();
 idb().then(idbAll).then(list=>{ if(list.length){ files=list; renderFiles(); renderSaveBar(); } });
 </script>
+<script src="hors-ligne.js"></script>
